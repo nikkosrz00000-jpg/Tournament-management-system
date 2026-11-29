@@ -1,0 +1,21 @@
+# Maven build output
+target/
+
+# Application data created at runtime
+tournament-data.txt
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+nbproject/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
